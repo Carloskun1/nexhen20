@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" manifest="cache.manifest">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DCM // NEXHEN 14.00 — CHAIN</title>
+<link rel="icon" type="image/svg+xml" href="../assets/dcm.svg">
+<link rel="stylesheet" href="../assets/nexhen.css">
+</head>
+<body>
+
+<div class="dx" aria-hidden="true">
+    <div class="dx-aurora a"></div>
+    <div class="dx-aurora b"></div>
+    <div class="dx-grid"></div>
+    <div class="dx-scan"></div>
+</div>
+
+<div class="term-shell">
+
+    <header class="term-head">
+        <div class="term-brand">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+                <defs>
+                    <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#35e6d0"/>
+                        <stop offset=".52" stop-color="#b44bff"/>
+                        <stop offset="1" stop-color="#2f6bff"/>
+                    </linearGradient>
+                </defs>
+                <path d="M24 2.5 42.5 13v22L24 45.5 5.5 35V13z" fill="none" stroke="url(#seal)" stroke-width="1.4"/>
+                <path d="M19 18h5.5a6 6 0 0 1 0 12H19z" fill="none" stroke="#d5e0f5" stroke-width="1.8"/>
+                <path d="M28 18.5 33.5 24 28 29.5" fill="none" stroke="#35e6d0" stroke-width="1.8"/>
+            </svg>
+            <h1>DCM // NEXHEN</h1>
+        </div>
+        <span class="term-status">afterglow chain &middot; fw 14.00 / 14.02<br>
+            DCM // NEXHEN</span>
+    </header>
+
+    <main class="term-main">
+        <div id="state">loading jailbreak...</div>
+        <div id="msgs"></div>
+        <div id="out"></div>
+    </main>
+
+</div>
+
+<script type="module">import "./jb.js";</script>
+<script src="../assets/nexhen-ui.js"></script>
+</body>
+</html>

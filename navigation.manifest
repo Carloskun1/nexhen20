@@ -1,0 +1,18 @@
+CACHE MANIFEST
+# nexhen-dark-dimension-v1 (2026-12-09)
+# navigation-v4: 14.00 / 14.02 only, DCM NEXHEN design
+
+CACHE:
+./
+index.html
+assets/dcm.svg
+assets/nexhen.css
+assets/nexhen.js
+assets/nexhen-ui.js
+1400/index.html
+1400/nexhen.html
+1400/cache.html
+1400/cache.manifest
+
+NETWORK:
+*
